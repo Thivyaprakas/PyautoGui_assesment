@@ -51,6 +51,9 @@ pyautogui.typewrite("weather information fetched successfully")
 #save the excel sheet with the name "daily_report_date.xlsx" in the desktop
 pyautogui.hotkey('ctrl', 's')
 time.sleep(2)
+#take screenshot of the excel sheet and save it in the desktop with the name "daily_report_date.png"
+screenshot = pyautogui.screenshot()
+screenshot.save("daily_report_" + datetime.now().strftime("%Y-%m-%d") + ".png") 
 #choose computer and then desktop as the location to save the file
 #click right arrow key once
 pyautogui.press('right')
